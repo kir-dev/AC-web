@@ -1,9 +1,7 @@
 <template>
-  <div>
     <button>
       <slot />
     </button>
-  </div>
 </template>
 
 <style scoped>
@@ -14,9 +12,10 @@ button {
   color: white;
   padding: 1em 1.25em;
   cursor: pointer;
-  box-shadow: 0px 4px 12px 0px rgb(0 0 0 / 12%);
+  box-shadow: 0px 4px 12px 0px rgb(0 0 0 / 20%);
   transition:  .3s;
   font-weight: bold;
+  width: fit-content;
 
  &:hover,
 &:focus {
