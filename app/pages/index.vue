@@ -70,7 +70,7 @@ main {
   display: grid;
   grid-template-columns: 1fr;
   grid-template-rows: repeat(4, min-content);
-  gap: 2em;
+  gap: 4em;
   width: 50%;
 }
 
