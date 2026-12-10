@@ -1,7 +1,17 @@
+@font-face {
+  font-family: 'Inter';
+  src: url('/fonts/Inter-VariableFont_opsz,wght.ttf') format('truetype');
+  font-weight: 400;
+  font-style: normal;
+  font-display: swap;
+}
+
 :root{
     --clr-SpicedWine: #733015;
     --clr-Cowhide: #442D1D;
     --clr-ToastedCaramel: #84592C;
     --clr-Oliveharvest: #9D9167;
     --clr-GoldenBatter: #E8D1A7;
+
+    font-family: 'Inter', sans-serif;
 }
