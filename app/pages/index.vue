@@ -24,7 +24,26 @@
     </div>
     <div id="thingsWeDo">
       <img class="wave" src="/img/wave1.svg" alt="">
-      asdasd
+      <div id="thingsWeDoContent">
+        <Frame>
+        <h2>Hangtechnika</h2>
+        <p>
+          asdsad
+        </p>
+      </Frame>
+      <Frame>
+        <h2>Fénytechnika</h2>
+        <p>
+          asdsad
+        </p>
+      </Frame>
+      <Frame>
+        <h2>Stúdió</h2>
+        <p>
+          asdsad
+        </p>
+      </Frame>
+      </div>
     </div>
 
   </main>
@@ -64,14 +83,27 @@ main {
 #thingsWeDo {
   background-color: var(--clr-SpicedWine);
   display: grid;
+  gap: 2em;
   justify-items: center;
   width: 100%;
+  padding-bottom: 2em;
 }
+
+#thingsWeDoContent {
+  width: 70%;
+  display: flex;
+  flex-wrap: wrap;
+  justify-content: center;
+  gap: 2em;
+ > * {
+  width: 30em;
+ }
+}
+
 
 .wave {
   width: 100%;
   background: linear-gradient(to bottom, var(--clr-GoldenBatter) 90%, var(--clr-SpicedWine));
 
 }
-
 </style>
