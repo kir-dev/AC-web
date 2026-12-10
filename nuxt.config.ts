@@ -2,5 +2,6 @@
 export default defineNuxtConfig({
   modules: ['@nuxt/icon/module', '@nuxt/image'],
   compatibilityDate: '2025-07-15',
-  devtools: { enabled: true }
+  devtools: { enabled: true },
+  css: ['~/assets/css/global.css'],
 })
